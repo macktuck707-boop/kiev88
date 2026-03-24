@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КИЕВ-88.su</title>
+    <style>
+        /* Общие стили страницы */
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            background-color: #fafafa;
+            color: #222;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 950px;
+        }
+
+        /* Шапка с названием КИЕВ-88 .su */
+        .header {
+            text-align: right;
+            margin-bottom: 25px;
+            padding-right: 10px;
+        }
+
+        .header h1 {
+            font-size: 4em;
+            font-weight: normal;
+            margin: 0;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .header h1 small {
+            font-size: 0.4em;
+            vertical-align: super;
+            color: #666;
+            margin-left: -5px;
+        }
+
+        /* Навигация (овальные вкладки) */
+        .nav {
+            display: flex;
+            justify-content: flex-end;
+            gap: 15px;
+            margin-bottom: 40px;
+            padding-right: 10px;
+        }
+
+        .nav-button {
+            display: inline-block;
+            border: 2px solid #222;
+            border-radius: 50px;
+            padding: 8px 30px;
+            text-decoration: none;
+            color: #222;
+            font-size: 1.1em;
+            font-weight: 500;
+            transition: all 0.2s ease;
+        }
+
+        .nav-button:hover {
+            background-color: #222;
+            color: #fff;
+        }
+
+        .nav-button.empty {
+            min-width: 60px;
+        }
+
+        /* Основной контент: фото слева, текст справа */
+        .content {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+            margin-top: 20px;
+        }
+
+        /* Квадратный блок для фото */
+        .photo-box {
+            flex: 0 0 450px;
+            width: 450px;
+            height: 450px;
+            border: 2.5px solid #222;
+            background-color: #eee;
+            overflow: hidden; /* Обрезает всё, что выходит за границы квадрата */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Стили для самой картинки внутри квадрата */
+        .photo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Заполняет квадрат без искажений */
+            display: block;
+        }
+
+        /* Блок для текста справа */
+        .text-area {
+            flex: 1;
+            font-size: 1.2em;
+            line-height: 1.6;
+            color: #333;
+            padding-top: 10px;
+        }
+
+        /* Адаптивность для мобильных устройств */
+        @media (max-width: 800px) {
+            .content {
+                flex-direction: column;
+                align-items: center;
+            }
+            .photo-box {
+                width: 100%;
+                max-width: 450px;
+                height: auto;
+                aspect-ratio: 1 / 1;
+            }
+            .header, .nav {
+                text-align: center;
+                justify-content: center;
+                padding-right: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <h1>КИЕВ-88<small>.su</small></h1>
+        </header>
+
+        <nav class="nav">
+            <a href="#" class="nav-button">ГАЛЕРЕЯ</a>
+            <a href="#" class="nav-button">О НАС</a>
+            <a href="#" class="nav-button empty">&nbsp;</a>
+        </nav>
+
+        <main class="content">
+            <div class="photo-box">
+                <img src="kiev88.jpg" alt="Среднеформатный фотоаппарат Киев-88">
+            </div>
+
+            <aside class="text-area">
+                <p>Тут будет текст о камере...</p>
+            </aside>
+        </main>
+    </div>
+
+</body>
+</html>
